@@ -1,7 +1,66 @@
-.name {
-    color: #0C4A6E;
+/* .main {
+    font-variant: small-caps;
+    font-weight: bolder;
+    font-size: 40px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+
+
+    @font-face {
+        font-family: aleycha;
+        src: url(aleycha.otf);
+    } */
+/* @font-face {
+    font-family: 'Aleeycha';
+    src: url('Aleeycha.otf') format('opentype');
+}
+
+.main {
+    font-variant: small-caps;
+    font-weight: bolder;
+    font-size: 40px;
+    font-family: 'Aleeycha', sans-serif;
 }
 
 .intro {
-    color: #0C4A6E;
+    font-family: 'Aleeycha', sans-serif;
+} */
+/* @font-face {
+    font-family: 'Aleeycha';
+    src: url('Aleeycha.otf') format('opentype');
+}
+
+.main {
+    font-variant: small-caps;
+    font-weight: bolder;
+    font-size: 40px;
+    font-family: 'Aleeycha', sans-serif;
+}
+
+.intro {
+    font-family: 'Aleeycha', sans-serif;
+} */
+@font-face {
+    font-family: 'aleeycha';
+    src: url('font/Aleycha.otf');
+}
+
+.main {
+
+    font-size: 100px;
+    text-decoration: underline;
+    font-family: 'Aleeycha';
+}
+
+.intro {
+    text-align: center;
+    text-decoration: underline;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.p1 {
+    text-align: center;
+    font-style: italic;
+    text-decoration: underline;
+    text-transform: uppercase;
 }
